@@ -1,23 +1,29 @@
 ### About me
-Heyo, I'm FowlestOTA. I am a game developer and musician based in Florida, United States.
 
-### My experience
-I have used the following programming languages:
+Hey, I'm FOWLEST, a game developer and musician in the field since 2019. I like contributing to the game development industry with tools for the future of game dev.
+
+### Skills
+
+I've used the languages:
+- Lua
 - Python
-- GDScript
 - JavaScript
-- Haxe
-- C#
-- C++
-- Assembly
+- C/C++
+- Rust
 
-### Facts about me
-Here are some interesting facts about me and my work:
-- I started in late 2019, at 8 years old
-- My first ever real project was a mod for the game Friday Night Funkin'
-- I've made a kernel for an operating system, bootable with GRUB and with a Busybox userspace
-- I have released multiple games from the ages of 10 to 14 at the time of writing this README.
-- I bought FL Studio at 11
+I've used the following tools:
+- Godot
+- Unity
+- Aseprite
+- Krita
+- FL Studio
+- LMMS
+
+I have written:
+- Game engines
+- Games (not many)
+- Simulations
 
 ### Contact
-If you'd like to reach out to me, shoot me a DM on Discord at `@_skyebleuu`!
+
+Feel free to add me at `fowluhh` on Discord, or find me at `@fowluhhdev.bsky.social` on Bluesky!
